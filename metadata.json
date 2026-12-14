@@ -1,0 +1,6 @@
+{
+  "name": "Smart Hospital Management System",
+  "description": "A modular Smart Hospital Management System with patient registration, dynamic doctor slot booking, atomic double-booking prevention, emergency priority heap queues, normal FIFO queues, and DSA visualizations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
